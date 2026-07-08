@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/buckster123-cerebrocortex-badge.png)](https://mseep.ai/app/buckster123-cerebrocortex)
+
 <p align="center">
   <img src="assets/banner.png" alt="CerebroCortex Banner" width="800"/>
 </p>
